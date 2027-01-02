@@ -1,0 +1,18 @@
+class Solution {
+    public int theMaximumAchievableX(int num, int t) {
+        return num+(2*t);
+    }
+}
+Accepted
+Runtime: 0 ms
+Case 1
+Case 2
+Input
+num =
+4
+t =
+1
+Output
+6
+Expected
+6
