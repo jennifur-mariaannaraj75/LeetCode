@@ -8,7 +8,7 @@ class Solution {
                 String left=longestNiceSubstring(s.substring(0,i));
                 String right=longestNiceSubstring(s.substring(i+1));
 
-                return left.length() > right.length() ? left : right;
+                return left.length() >= right.length() ? left : right;
             }
         }
         return s;
