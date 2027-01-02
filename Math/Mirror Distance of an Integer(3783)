@@ -1,0 +1,26 @@
+class Solution {
+    public int mirrorDistance(int n) {
+        int original=n;
+        int rev=0;
+
+        while(n>0){
+            rev=rev*10 + n%10;
+            n/=10;
+        }
+
+        return Math.abs(rev-original);
+    }
+}
+
+Accepted
+Runtime: 0 ms
+Case 1
+Case 2
+Case 3
+Input
+n =
+25
+Output
+27
+Expected
+27
